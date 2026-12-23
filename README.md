@@ -17,8 +17,8 @@ A small desktop app to download YouTube videos or just their audio. It was my fi
 ## Installation
 
 ```bash
-git clone https://github.com/<your-user>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/NottaCrab/ViD.git
+cd ViD
 python vid.py
 ```
 
